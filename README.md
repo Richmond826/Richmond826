@@ -1,16 +1,17 @@
-## Hi there 👋
+# Yo, I'm Richmond826 🍵
 
-<!--
-**Richmond826/Richmond826** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always tinkering. Machine learning engineer.
 
-Here are some ideas to get you started:
+> Yo! Full-stack engineer — Lua — Lithuanian native, Serbian speaker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`C#` · `HTML & CSS` · `Kotlin` · `Go` · `Java & Kotlin`.
+
+**What are you working on right now?**
+Building a parser for an obscure format; Exploring developer tooling; Around Denver USA.
+
+**What do you do?**
+I'm a machine learning engineer. Stay curious. Based in Denver USA.
+
+**What are you interested in?**
+Mostly debugging, performance and testing.
